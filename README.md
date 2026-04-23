@@ -14,9 +14,9 @@ Ask questions about the video, and the app answers them based only on the transc
 Simple, Clean UI:
 Built using Streamlit with a tab-based layout and custom styling for a smooth user experience.
 Tech Stack
-Frontend: Streamlit + Custom CSS
-Backend: Python
-Media Processing: yt-dlp, FFmpeg
-Transcription: OpenAI Whisper (local)
-AI Processing: Groq API (Llama 3.3 70B)
-PDF Generation: FPDF2
+Frontend: Streamlit + Custom CSS.
+Backend: Python.
+Media Processing: yt-dlp, FFmpeg.
+Transcription: OpenAI Whisper (local).
+AI Processing: Groq API (Llama 3.3 70B).
+PDF Generation: FPDF2.
